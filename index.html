@@ -22,6 +22,17 @@ a{color:#2A4FD6}a:hover{color:#16161A}
 .cnote{margin:16px 0 0;font-size:13px;color:#5A5A66}
 html{scroll-behavior:smooth}
 @media (max-width:700px){[style*="grid-column: span 2"]{grid-column:1 / -1 !important}section[style*="padding: 64px 56px"],section[style*="padding: 72px 56px"]{padding:40px 28px !important}}
+.ttl{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:10px;font:700 22px 'Noto Sans KR',sans-serif;color:#16161A}
+.ttl:hover{color:#2A4FD6}.ttl:focus-visible{outline:2px solid #2A4FD6;outline-offset:4px;border-radius:6px}
+.ttl-tag{font:600 12px Inter,sans-serif;color:#2A4FD6;padding:5px 10px;border-radius:999px;background:#EEF1FF}
+.modal{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px}
+.modal[hidden]{display:none}
+.mback{position:absolute;inset:0;background:rgba(22,22,26,.55);cursor:pointer}
+.mbox{position:relative;width:100%;max-width:640px;max-height:86vh;overflow-y:auto;background:#FFF;border-radius:28px;padding:36px 40px;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+.mhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.mlabel{margin:0;font:600 13px Inter,sans-serif;color:#2A4FD6}
+.mtitle{margin:0 0 20px;font:700 28px 'Noto Sans KR',sans-serif;letter-spacing:-.03em}
+.mclose{width:44px;height:44px;border-radius:999px;border:0;background:#F2F2F4;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
 </style>
 </head>
 <body>
@@ -71,7 +82,7 @@ html{scroll-behavior:smooth}
 <img src="assets/yeoreum-gobaek.webp" alt="여름고백 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
 <div style="padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
 <p style="margin: 0; font: 600 13px Inter, sans-serif; color: #2A4FD6">01 · SUMMER · 발라드</p>
-<h3 style="margin: 0; font: 700 22px 'Noto Sans KR', sans-serif">여름고백</h3>
+<h3 style="margin: 0"><button class="ttl" type="button" data-i="0" aria-haspopup="dialog" aria-label="여름고백 전체 크레딧 보기">여름고백<span class="ttl-tag">Credits</span></button></h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.7; color: #3D3F55; flex-grow: 1">뜨거운 여름의 온도만큼 깊어가는 마음을 전하는 고백.</p>
 <p style="margin: 0; font-size: 13px; line-height: 1.7; color: #5A5A66">feat. 채온 · 2023.08.17<br>기획 · 작사 · 작곡</p>
 <div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" href="https://open.spotify.com/album/2qRCQJ27TMYQtMJPdcbrlL">Spotify ↗</a><a class="chip" href="https://youtu.be/58H9jQI0JtU">Video ↗</a></div>
@@ -81,7 +92,7 @@ html{scroll-behavior:smooth}
 <img src="assets/eonjena-bom.webp" alt="언제나 봄이 돼줄래 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
 <div style="padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
 <p style="margin: 0; font: 600 13px Inter, sans-serif; color: #2A4FD6">02 · SPRING · 발라드</p>
-<h3 style="margin: 0; font: 700 22px 'Noto Sans KR', sans-serif">언제나 봄이 돼줄래</h3>
+<h3 style="margin: 0"><button class="ttl" type="button" data-i="1" aria-haspopup="dialog" aria-label="언제나 봄이 돼줄래 전체 크레딧 보기">언제나 봄이 돼줄래<span class="ttl-tag">Credits</span></button></h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.7; color: #3D3F55; flex-grow: 1">계절이 지나 다시 봄이 온다면 우리는 어떤 모습일까. 걱정 반, 설렘 반.</p>
 <p style="margin: 0; font-size: 13px; line-height: 1.7; color: #5A5A66">feat. 주대건 · 2024.04.05<br>기획 · 작곡</p>
 <div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" href="https://open.spotify.com/album/5aMIWz6OLYcqbHNkdGX3RD">Spotify ↗</a><a class="chip" href="https://youtu.be/OsRdO_zLKX4">Video ↗</a></div>
@@ -91,7 +102,7 @@ html{scroll-behavior:smooth}
 <img src="assets/fall-with-you.webp" alt="Fall with you 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
 <div style="padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
 <p style="margin: 0; font: 600 13px Inter, sans-serif; color: #2A4FD6">03 · FALL · R&amp;B/Soul</p>
-<h3 style="margin: 0; font: 700 22px 'Noto Sans KR', sans-serif">Fall with you</h3>
+<h3 style="margin: 0"><button class="ttl" type="button" data-i="2" aria-haspopup="dialog" aria-label="Fall with you 전체 크레딧 보기">Fall with you<span class="ttl-tag">Credits</span></button></h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.7; color: #3D3F55; flex-grow: 1">변한 것은 우리가 아닌 짙어진 계절뿐. 어색한 침묵 속 연인을 그린 가을 R&amp;B.</p>
 <p style="margin: 0; font-size: 13px; line-height: 1.7; color: #5A5A66">feat. YICHAE, Sihyeon Luliano · 2024.10.23<br>기획 · 작곡</p>
 <div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" href="https://open.spotify.com/album/29kzRBwB4Rug9rSo9ASuxJ">Spotify ↗</a><a class="chip" href="https://youtu.be/shSRy2bFdyU">Video ↗</a></div>
@@ -101,14 +112,14 @@ html{scroll-behavior:smooth}
 <img src="assets/acedia.webp" alt="Acedia 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
 <div style="padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
 <p style="margin: 0; font: 600 13px Inter, sans-serif; color: #2A4FD6">04 · WINTER · 록/메탈</p>
-<h3 style="margin: 0; font: 700 22px 'Noto Sans KR', sans-serif">Acedia</h3>
+<h3 style="margin: 0"><button class="ttl" type="button" data-i="3" aria-haspopup="dialog" aria-label="Acedia 전체 크레딧 보기">Acedia<span class="ttl-tag">Credits</span></button></h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.7; color: #3D3F55; flex-grow: 1">권태와 무기력을 뜻하는 ‘Acedia’. 시리즈를 록 사운드로 마무리한 겨울.</p>
 <p style="margin: 0; font-size: 13px; line-height: 1.7; color: #5A5A66">feat. 김경준 (Broken Valentine) · 2025.12.21<br>기획 · 작곡</p>
 <div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" href="https://open.spotify.com/track/1LWVxPQJl6nOfGyBV8KSQe">Spotify ↗</a></div>
 </div>
 </article>
 
-<section style="grid-column: span 2; background: #FFFFFF; border-radius: 28px; padding: 40px">
+<section style="grid-column: 1 / -1; background: #FFFFFF; border-radius: 28px; padding: 40px">
 <p style="margin: 0 0 20px; font: 600 13px Inter, sans-serif; color: #2A4FD6">WHY FOUR SEASONS</p>
 <p style="margin: 0 0 28px; font-size: 17px; line-height: 1.85">한 곡으로는 아티스트가 기억되기 어렵다고 생각했습니다. 그래서 ‘계절’이라는 하나의 틀을 세우고, 여름의 고백에서 겨울의 권태까지 네 장의 싱글을 하나의 이야기로 이었습니다. 곡마다 다른 피처링 아티스트와 만나 색을 더하면서도, 시리즈 전체는 ‘김우정의 일 년’이라는 한 방향을 지켰습니다.</p>
 <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; font-size: 13px; text-align: center">
@@ -120,10 +131,6 @@ html{scroll-behavior:smooth}
 <p style="margin: 12px 0 0; font-size: 13px; color: #5A5A66">한 시리즈 안에서 장르를 넓혀 간 기록</p>
 </section>
 
-<section style="grid-column: span 2; background: #FFFFFF; border-radius: 28px; padding: 40px">
-<p style="margin: 0 0 20px; font: 600 13px Inter, sans-serif; color: #2A4FD6">FULL CREDITS</p>
-<div role="tablist" aria-label="곡 선택" class="tabs"><button class="tab" type="button" role="tab" aria-selected="true" data-i="0">여름고백</button><button class="tab" type="button" role="tab" aria-selected="false" data-i="1">언제나 봄이 돼줄래</button><button class="tab" type="button" role="tab" aria-selected="false" data-i="2">Fall with you</button><button class="tab" type="button" role="tab" aria-selected="false" data-i="3">Acedia</button></div><div class="panel" role="tabpanel" data-i="0"><div class="cgrid"><div class="crow"><span>기획</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>김우정, 라포</span></div><div class="crow"><span>Lyrics</span><span>김우정, 제이나</span></div><div class="crow"><span>Arranged</span><span>라포</span></div><div class="crow"><span>Vocal</span><span>채온 (CHAION)</span></div><div class="crow"><span>Guitar</span><span>장재원</span></div><div class="crow"><span>Bass</span><span>김동철</span></div><div class="crow"><span>Drums · Keys · Synth</span><span>라포</span></div><div class="crow"><span>Vocal Director</span><span>제이나</span></div><div class="crow"><span>Music Producer</span><span>라포</span></div><div class="crow"><span>Mixed</span><span>김태용 @AMPIA Studio</span></div><div class="crow"><span>Mastered</span><span>HBMS @Joseph J Park</span></div><div class="crow"><span>Artwork &amp; Design</span><span>삼장</span></div></div><p class="cnote">라포뮤직 · (주)디지탈레코드 · 2023.08.17</p></div><div class="panel" role="tabpanel" data-i="1" hidden><div class="cgrid"><div class="crow"><span>Album Planning</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>김우정, 라포</span></div><div class="crow"><span>Lyrics</span><span>제이나</span></div><div class="crow"><span>Arranged</span><span>라포</span></div><div class="crow"><span>Vocal</span><span>주대건</span></div><div class="crow"><span>Guitar</span><span>임선호</span></div><div class="crow"><span>String</span><span>강민훈 @AimStrings</span></div><div class="crow"><span>Bass</span><span>김동철</span></div><div class="crow"><span>Guide Vocal</span><span>남교위</span></div><div class="crow"><span>Music Producer</span><span>라포</span></div><div class="crow"><span>Mixed</span><span>김태용 @AMPIA Studio</span></div><div class="crow"><span>Mastered</span><span>권남우 @82_1Sound</span></div><div class="crow"><span>Artwork</span><span>Goedart</span></div></div><p class="cnote">라포뮤직 · 오감엔터테인먼트 · 2024.04.05</p></div><div class="panel" role="tabpanel" data-i="2" hidden><div class="cgrid"><div class="crow"><span>Album Planning</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>라포, 김우정</span></div><div class="crow"><span>Lyrics</span><span>제이나, Sihyeon Luliano</span></div><div class="crow"><span>Arranged</span><span>라포</span></div><div class="crow"><span>Vocal</span><span>YICHAE</span></div><div class="crow"><span>Rap</span><span>Sihyeon Luliano</span></div><div class="crow"><span>Guitar</span><span>장재원</span></div><div class="crow"><span>Programming</span><span>라포</span></div><div class="crow"><span>Vocal Director</span><span>제이나</span></div><div class="crow"><span>Music Producer</span><span>라포</span></div><div class="crow"><span>Mixed</span><span>김태용 @AMPIA Studio</span></div><div class="crow"><span>Mastered</span><span>Joseph J Park @HBMS</span></div></div><p class="cnote">라포뮤직 · 오감엔터테인먼트 · 2024.10.23</p></div><div class="panel" role="tabpanel" data-i="3" hidden><div class="cgrid"><div class="crow"><span>기획</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>김우정 외 2명</span></div><div class="crow"><span>Featuring</span><span>김경준 of Broken Valentine</span></div><div class="crow"><span>Producer</span><span>RAPPORT</span></div><div class="crow"><span>Genre</span><span>록/메탈</span></div></div><p class="cnote">라포뮤직 · 지니뮤직, Stone Music Entertainment · 2025.12.21</p></div>
-</section>
 
 <section style="grid-column: 1 / -1; padding: 56px 4px 8px"><h2 style="margin: 0 0 12px; font: 700 clamp(28px, 3vw, 40px) 'Noto Sans KR', sans-serif; letter-spacing: -.035em">나에게 먼저 해 본 방식으로, 다른 아티스트를</h2><p style="margin: 0; font-size: 16px; color: #5A5A66">사계절 프로젝트에서 직접 거친 과정이 신인 아티스트 기획의 기준이 됩니다.</p></section>
 <section style="background: #FFFFFF; border-radius: 28px; padding: 36px"><p style="margin: 0 0 40px; font: 700 15px Inter, sans-serif; color: #2A4FD6">01</p><h3 style="margin: 0 0 12px; font: 700 22px 'Noto Sans KR', sans-serif; letter-spacing: -.02em">세계관을 먼저 세웁니다</h3><p style="margin: 0; font-size: 15px; line-height: 1.75; color: #5A5A66">곡 하나가 아니라 아티스트가 기억될 큰 틀을 먼저 그립니다. 사계절처럼, 이어서 들을 이유를 만듭니다.</p></section>
@@ -173,10 +180,20 @@ html{scroll-behavior:smooth}
 <p style="margin: 32px 4px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #5A5A66"><span>© Kim WooJeong</span><span>Seoul, Korea</span></p>
 </div>
 </div>
+<div class="modal" id="credits" role="dialog" aria-modal="true" aria-label="전체 크레딧" hidden>
+<div class="mback" data-close></div>
+<div class="mbox">
+<div class="mhead"><p class="mlabel">FULL CREDITS</p><button type="button" class="mclose" data-close aria-label="닫기"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#16161A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
+<div class="mpanel" data-i="0" hidden><h3 class="mtitle">여름고백</h3><div class="cgrid"><div class="crow"><span>기획</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>김우정, 라포</span></div><div class="crow"><span>Lyrics</span><span>김우정, 제이나</span></div><div class="crow"><span>Arranged</span><span>라포</span></div><div class="crow"><span>Vocal</span><span>채온 (CHAION)</span></div><div class="crow"><span>Guitar</span><span>장재원</span></div><div class="crow"><span>Bass</span><span>김동철</span></div><div class="crow"><span>Drums · Keys · Synth</span><span>라포</span></div><div class="crow"><span>Vocal Director</span><span>제이나</span></div><div class="crow"><span>Music Producer</span><span>라포</span></div><div class="crow"><span>Mixed</span><span>김태용 @AMPIA Studio</span></div><div class="crow"><span>Mastered</span><span>HBMS @Joseph J Park</span></div><div class="crow"><span>Artwork &amp; Design</span><span>삼장</span></div></div><p class="cnote">라포뮤직 · (주)디지탈레코드 · 2023.08.17</p></div><div class="mpanel" data-i="1" hidden><h3 class="mtitle">언제나 봄이 돼줄래</h3><div class="cgrid"><div class="crow"><span>Album Planning</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>김우정, 라포</span></div><div class="crow"><span>Lyrics</span><span>제이나</span></div><div class="crow"><span>Arranged</span><span>라포</span></div><div class="crow"><span>Vocal</span><span>주대건</span></div><div class="crow"><span>Guitar</span><span>임선호</span></div><div class="crow"><span>String</span><span>강민훈 @AimStrings</span></div><div class="crow"><span>Bass</span><span>김동철</span></div><div class="crow"><span>Guide Vocal</span><span>남교위</span></div><div class="crow"><span>Music Producer</span><span>라포</span></div><div class="crow"><span>Mixed</span><span>김태용 @AMPIA Studio</span></div><div class="crow"><span>Mastered</span><span>권남우 @82_1Sound</span></div><div class="crow"><span>Artwork</span><span>Goedart</span></div></div><p class="cnote">라포뮤직 · 오감엔터테인먼트 · 2024.04.05</p></div><div class="mpanel" data-i="2" hidden><h3 class="mtitle">Fall with you</h3><div class="cgrid"><div class="crow"><span>Album Planning</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>라포, 김우정</span></div><div class="crow"><span>Lyrics</span><span>제이나, Sihyeon Luliano</span></div><div class="crow"><span>Arranged</span><span>라포</span></div><div class="crow"><span>Vocal</span><span>YICHAE</span></div><div class="crow"><span>Rap</span><span>Sihyeon Luliano</span></div><div class="crow"><span>Guitar</span><span>장재원</span></div><div class="crow"><span>Programming</span><span>라포</span></div><div class="crow"><span>Vocal Director</span><span>제이나</span></div><div class="crow"><span>Music Producer</span><span>라포</span></div><div class="crow"><span>Mixed</span><span>김태용 @AMPIA Studio</span></div><div class="crow"><span>Mastered</span><span>Joseph J Park @HBMS</span></div></div><p class="cnote">라포뮤직 · 오감엔터테인먼트 · 2024.10.23</p></div><div class="mpanel" data-i="3" hidden><h3 class="mtitle">Acedia</h3><div class="cgrid"><div class="crow"><span>기획</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>김우정 외 2명</span></div><div class="crow"><span>Featuring</span><span>김경준 of Broken Valentine</span></div><div class="crow"><span>Producer</span><span>RAPPORT</span></div><div class="crow"><span>Genre</span><span>록/메탈</span></div></div><p class="cnote">라포뮤직 · 지니뮤직, Stone Music Entertainment · 2025.12.21</p></div>
+</div>
+</div>
 <script>
-document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){var i=b.dataset.i;
-document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-selected',t.dataset.i===i?'true':'false')});
-document.querySelectorAll('.panel').forEach(function(p){p.hidden=p.dataset.i!==i});});});
+(function(){var m=document.getElementById('credits'),last=null;
+function open(i){m.querySelectorAll('.mpanel').forEach(function(p){p.hidden=p.dataset.i!==i});m.hidden=false;document.body.style.overflow='hidden';m.querySelector('.mclose').focus();}
+function close(){m.hidden=true;document.body.style.overflow='';if(last)last.focus();}
+document.querySelectorAll('.ttl').forEach(function(b){b.addEventListener('click',function(){last=b;open(b.dataset.i)})});
+m.querySelectorAll('[data-close]').forEach(function(x){x.addEventListener('click',close)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)close()});})();
 </script>
 </body>
 </html>
