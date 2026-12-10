@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="김우정 — A&amp;R / New Artist Development 포트폴리오. 사계절 프로젝트로 이야기를 먼저 세우고 음악을 기획해 온 경험으로 신인 아티스트의 이야기를 만듭니다.">
+<meta name="robots" content="noindex"><title>[미리보기] 김우정 — A&amp;R / New Artist Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F2F2F4}
+a{color:#2A4FD6}a:hover{color:#16161A}
+.chip{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;background:#F2F2F4;color:#16161A;font:500 13px Inter,sans-serif;text-decoration:none}
+.chip:hover{background:#E4E6F0;color:#16161A}
+.tab{cursor:pointer}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:24px}
+.tab{min-height:40px;padding:0 16px;border-radius:999px;border:0;font:500 14px 'Noto Sans KR',sans-serif;background:#F2F2F4;color:#16161A;cursor:pointer}
+.tab[aria-selected="true"]{background:#16161A;color:#FFFFFF}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 28px}
+.crow{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #EEEEF2;font-size:14px;line-height:1.5}
+.crow span:first-child{color:#5A5A66}.crow span:last-child{text-align:right}
+.cnote{margin:16px 0 0;font-size:13px;color:#5A5A66}
+html{scroll-behavior:smooth}
+@media (max-width:700px){[style*="grid-column: span 2"]{grid-column:1 / -1 !important}section[style*="padding: 56px; display"],section[style*="padding: 72px 56px"]{padding:40px 28px !important}}
+.ttl{all:unset;cursor:pointer;display:inline;font:700 20px/1.35 'Noto Sans KR',sans-serif;letter-spacing:-.03em;color:#16161A}
+.ttl:hover{opacity:.75}.ttl:focus-visible{outline:2px solid #2A4FD6;outline-offset:4px;border-radius:6px}
+.ttl-tag{display:inline-block;margin-left:6px;vertical-align:3px;white-space:nowrap;font:600 11px/1 Inter,sans-serif;color:#2A4FD6;padding:4px 8px;border-radius:999px;background:#EEF1FF}
+.modal{font-family:Inter,'Noto Sans KR',sans-serif;color:#16161A;position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px}
+.modal[hidden]{display:none}
+.mback{position:absolute;inset:0;background:rgba(22,22,26,.55);cursor:pointer}
+.mbox{position:relative;width:100%;max-width:640px;max-height:86vh;overflow-y:auto;background:#FFF;border-radius:28px;padding:36px 40px;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+.mhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.mlabel{margin:0;font:600 13px Inter,sans-serif;color:#2A4FD6}
+.mtitle{margin:0 0 20px;font:700 28px 'Noto Sans KR',sans-serif;letter-spacing:-.03em}
+.mclose{width:44px;height:44px;border-radius:999px;border:0;background:#F2F2F4;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.mcard{transition:transform .35s ease,box-shadow .35s ease}
+.mcard:hover{transform:translateY(-8px);box-shadow:0 24px 48px rgba(22,22,26,.16)}
+.mcard .cv{transition:transform .6s ease}
+.mcard:hover .cv{transform:scale(1.06)}
+.mcard .chip:hover{filter:brightness(.95)}
+.reveal{opacity:0;transform:translateY(28px)}
+.reveal.in{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none}.reveal.in{animation:none}.mcard,.mcard .cv{transition:none}}
+body{word-break:keep-all;overflow-wrap:break-word}
+@media (max-width:900px){.hero-prof{flex-basis:100% !important;display:flex;flex-wrap:wrap;gap:24px 28px;align-items:center}.hero-prof img{width:220px !important;margin:0 !important}.hero-prof>div{flex:1 1 280px}}
+@media (max-width:700px){.hero-prof img{width:100% !important}}
+@media (max-width:1100px){.main-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width:700px){.main-grid{grid-template-columns:1fr !important}}
+
+/* ===== preview effects ===== */
+.ln{display:block;overflow:hidden;padding-bottom:.06em}
+.ln>span{display:inline-block;animation:lineUp .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes lineUp{from{transform:translateY(105%);opacity:0}to{transform:none;opacity:1}}
+.fadein{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+#topbar{position:sticky;top:0;z-index:40;margin:0 -16px;padding-left:20px !important;padding-right:20px !important;transition:background .3s,box-shadow .3s,backdrop-filter .3s;border-radius:0 0 22px 22px}
+#topbar.stuck{background:rgba(242,242,244,.72);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 6px 24px rgba(22,22,26,.08);padding-bottom:16px !important;padding-top:16px !important}
+.tiltcard{transition:transform .25s ease,box-shadow .35s ease;transform-style:preserve-3d;will-change:transform}
+.tiltcard:hover{box-shadow:0 24px 48px rgba(22,22,26,.18)}
+.modal:not([hidden]) .mback{animation:fadeIn .25s ease both}
+.modal:not([hidden]) .mbox{animation:pop .38s cubic-bezier(.2,.9,.25,1.15) both}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.94)}to{opacity:1;transform:none}}
+.fx{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:inherit;z-index:2;opacity:0;transition:opacity .5s ease}
+.mcard:hover .fx,.fx.play{opacity:1}
+.fx i{position:absolute;top:-10%;display:block;opacity:0}
+.mcard:hover .fx i,.fx.play i{animation-play-state:running}
+.fx i{animation-play-state:paused;animation-iteration-count:infinite}
+.fx.spring i{width:13px;height:10px;background:#F6B3C6;border-radius:80% 0 80% 0;animation-name:fallSway}
+.fx.fall i{width:15px;height:15px;background:#D2843D;border-radius:0 70% 0 70%;animation-name:fallSpin}
+.fx.winter i{width:7px;height:7px;background:#fff;border-radius:50%;animation-name:snow}
+.fx.summer i{top:auto;bottom:-6%;width:5px;height:5px;background:#fff;border-radius:50%;box-shadow:0 0 8px 2px rgba(255,255,255,.9);animation-name:sparkle}
+@keyframes fallSway{0%{opacity:0;transform:translate(0,0) rotate(0)}10%{opacity:1}50%{transform:translate(18px,55vh) rotate(160deg)}100%{opacity:0;transform:translate(-14px,110vh) rotate(320deg)}}
+@keyframes fallSpin{0%{opacity:0;transform:translate(0,0) rotate(0)}10%{opacity:1}100%{opacity:0;transform:translate(-26px,110vh) rotate(540deg)}}
+@keyframes snow{0%{opacity:0;transform:translate(0,0)}10%{opacity:.95}100%{opacity:0;transform:translate(12px,110vh)}}
+@keyframes sparkle{0%{opacity:0;transform:translateY(0) scale(.4)}30%{opacity:1;transform:translateY(-20vh) scale(1)}100%{opacity:0;transform:translateY(-60vh) scale(.3)}}
+.pv-badge{position:fixed;left:16px;bottom:16px;z-index:60;padding:8px 14px;border-radius:999px;background:#16161A;color:#fff;font:600 12px Inter,'Noto Sans KR',sans-serif;opacity:.85}
+@media (prefers-reduced-motion: reduce){.ln>span,.fadein{animation:none}.fx{display:none}.tiltcard{transition:none}}
+</style>
+</head>
+<body>
+<div style="background: #F2F2F4; color: #16161A; font-family: Inter, 'Noto Sans KR', sans-serif">
+<div style="max-width: 1240px; margin: 0 auto; padding: 24px 32px 64px">
+
+<header id="topbar" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 8px 4px 28px; font: 500 14px Inter, sans-serif">
+<span style="font-weight: 700">Kim WooJeong</span>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px">
+<a href="#anr" style="color: #16161A; text-decoration: none">A&amp;R</a>
+<a href="#seasons" style="color: #16161A; text-decoration: none">Four Seasons</a>
+<a href="#tools" style="color: #16161A; text-decoration: none">Tools</a>
+<a href="https://nosy-trust-70b.notion.site/anrwoojeong?pvs=74" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 999px; border: 1px solid #2A4FD6; color: #2A4FD6; text-decoration: none">Notion Portfolio ↗</a>
+<a href="mailto:wujeong.kim@gmail.com" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 999px; background: #2A4FD6; color: #FFFFFF; text-decoration: none">Contact</a>
+</nav>
+</header>
+
+<div class="main-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+
+<section style="grid-column: 1 / -1; background: #2A4FD6; color: #FFFFFF; border-radius: 28px; padding: 56px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0">
+<p style="margin: 0 0 28px; font: 500 14px Inter, sans-serif; color: #D6DEFF">A&amp;R · New Artist Development</p>
+<h1 style="margin: 0 0 28px; font: 700 clamp(44px, 5.6vw, 80px)/1.08 'Noto Sans KR', sans-serif; letter-spacing: -.045em"><span class="ln"><span style="animation-delay:0.08s">곡을 써 본 A&amp;R,</span></span><span class="ln"><span style="animation-delay:0.20s">이야기를 만드는</span></span><span class="ln"><span style="animation-delay:0.32s">기획자.</span></span></h1>
+<p class="fadein" style="animation-delay:.5s; max-width: 520px; margin: 0; font-size: 16px; line-height: 1.8; color: #E8ECFF">‘사계절 프로젝트’에서 한 사람의 1년을 네 계절의 이야기로 먼저 세우고, 그 이야기에 맞는 곡과 목소리를 찾아 네 장의 싱글로 발매했습니다. 이제 그 방식으로 신인 아티스트의 이야기를 함께 만들어 갑니다.</p>
+</div>
+<div class="hero-prof fadein" style="animation-delay:.35s; flex: 0 1 400px; min-width: 0">
+<img src="assets/profile.webp" alt="김우정 프로필 사진" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 24px; object-fit: cover; object-position: 50% 15%; display: block; margin-bottom: 24px">
+<div style="display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 12px 16px; font-size: 15px; line-height: 1.6">
+<span style="color: #B9C6FF">이름</span><span style="font-weight: 700">김우정 KIM WooJeong</span>
+<span style="color: #B9C6FF">학력</span><span>부산예술대학교 뮤직크리에이터과 졸업<br>명지대학교 미디어앤아트테크놀로지학과 졸업</span>
+<span style="color: #B9C6FF">연락</span><span><a href="mailto:wujeong.kim@gmail.com" style="color: #FFFFFF">wujeong.kim@gmail.com</a><br><a href="https://www.instagram.com/frienndshhip/" style="color: #FFFFFF">@frienndshhip</a></span>
+</div>
+</div>
+</section>
+
+<section class="reveal" style="grid-column: 1 / -1; background: #E9EDFF; border-radius: 28px; padding: 28px; display: flex; flex-wrap: wrap; gap: 28px 44px; align-items: center">
+<img src="assets/exhibition-ghetto.webp" alt="전시 〈마지막 이야기, 겨울〉 현장 — 사계절 싱글 커버 액자와 감상용 태블릿" style="flex: 1 1 440px; min-width: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 50%; border-radius: 20px; display: block">
+<div style="flex: 1 1 360px; min-width: 0; padding: 8px 12px 8px 0">
+<p style="margin: 0 0 20px; font: 700 19px/1.45 'Noto Sans KR', sans-serif; letter-spacing: -.02em; color: #2A4FD6">2025 지역문화예술육성지원사업 다원분야(전시) 선정</p>
+<h2 style="margin: 0 0 10px; text-indent: -.42em; font: 700 clamp(30px, 3.4vw, 46px)/1.2 'Noto Sans KR', sans-serif; letter-spacing: -.04em">〈마지막 이야기, 겨울〉</h2>
+<p style="margin: 0 0 28px; font: 500 18px 'Noto Sans KR', sans-serif; color: #2A4FD6">2025.12.20 · 카페 게토 · 주최·주관 김우정</p>
+<p style="margin: 0 0 18px; font-size: 17px; line-height: 1.8; color: #3D3F55">사계절 음반 시리즈의 마지막 장을 전시로 열었습니다. 네 계절의 이야기를 담은 리플렛과 음반, 겨울의 정서를 담은 특별 메뉴로 음악을 듣고, 읽고, 맛보는 공간을 직접 기획·운영했습니다.</p>
+<p style="margin: 0; font-size: 14px; color: #5A5A66">후원 경상남도 · 경남문화예술진흥원</p>
+</div>
+</section>
+
+<section class="reveal" id="anr" style="grid-column: 1 / -1; padding: 56px 4px 8px"><h2 style="margin: 0; font: 700 clamp(28px, 3vw, 40px) 'Noto Sans KR', sans-serif; letter-spacing: -.035em">A&amp;R Works</h2></section>
+
+<div style="grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<article class="reveal tiltcard" data-d="0" style="background: #2A4FD6; color: #FFFFFF; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
+<img src="https://i.scdn.co/image/ab67616d0000b273f12ab5389782ffaf63fa3e0e" alt="HARMONY 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
+<div style="padding: 28px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
+<p style="margin: 0; font: 600 13px/1.5 Inter, sans-serif; color: #D6DEFF">2024.11.06 · HARMONY · 정규 · 록/메탈/뉴에이지/일렉트로니카/R&amp;B/Soul</p>
+<h3 style="margin: 0; font: 700 36px/1 Inter, sans-serif; letter-spacing: -.035em">HARMONY</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.75; color: #E8ECFF; flex-grow: 1">인간의 내면과 외부 세계, 현실과 초현실의 경계를 넘나드는 12곡의 음악 여행. 90년대 음악의 전통에 현대적인 팝을 결합한 앨범으로, 라포뮤직의 지원 아래 A&amp;R로 크레딧에 이름을 올렸습니다.</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #D6DEFF">A&amp;R 김우정 · Supported by 라포뮤직</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" href="https://open.spotify.com/album/5FLuKpPzJdSFE5iwpAxjPV">Spotify ↗</a><a class="chip" href="https://youtu.be/A_Vs4Y2EFo4">Video ↗</a></div>
+</div>
+</article>
+<article class="reveal tiltcard" data-d="1" style="background: #2A4FD6; color: #FFFFFF; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
+<img src="https://i.scdn.co/image/ab67616d0000b2733de401508348a77667c300a1" alt="Universe 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
+<div style="padding: 28px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
+<p style="margin: 0; font: 600 13px/1.5 Inter, sans-serif; color: #D6DEFF">2024.10.18 · Universe · 싱글 · 일렉트로니카</p>
+<h3 style="margin: 0; font: 700 36px/1 Inter, sans-serif; letter-spacing: -.035em">Universe</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.75; color: #E8ECFF; flex-grow: 1">드라마 ‘삼체’에서 모티브를 얻은 UK Garage 싱글. 평행우주와 미지의 존재에 대한 상상을 안무가 더해진 하이틴 감성 M/V로 풀었고, 통영 디피랑·동피랑에서 촬영했습니다.</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #D6DEFF">A&amp;R 문화리아츠도로시 · 김우정 (assist)</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" href="https://open.spotify.com/album/7o8fhHXTd75QgjbZTcSE58">Spotify ↗</a><a class="chip" href="https://youtu.be/TxWaj7m0Cp4">Video ↗</a></div>
+</div>
+</article>
+<article class="reveal tiltcard" data-d="2" style="background: #2A4FD6; color: #FFFFFF; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
+<img src="assets/my-dreams.webp" alt="My Dreams 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
+<div style="padding: 28px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
+<p style="margin: 0; font: 600 13px/1.5 Inter, sans-serif; color: #D6DEFF">2022.12.17 · My Dreams · 싱글 · 록/메탈</p>
+<h3 style="margin: 0; font: 700 36px/1 Inter, sans-serif; letter-spacing: -.035em">My Dreams</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.75; color: #E8ECFF; flex-grow: 1">학교에서 보낸 10대의 마지막을 추억하고, 새롭게 펼쳐질 꿈을 응원하는 프로젝트 싱글. 학생 아티스트들과 함께 곡을 만들고 앨범 기획에 참여했습니다.</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #D6DEFF">Album Planning 김우정, 홍창민, 라포 · 공동 작곡</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" href="https://open.spotify.com/album/1HpwsdsiLYhU9Yk1utR3pZ">Spotify ↗</a><a class="chip" href="https://youtu.be/08jWWM_OtJA">Video ↗</a></div>
+</div>
+</article>
+</div>
+
+<section class="reveal" id="seasons" style="grid-column: 1 / -1; padding: 56px 4px 8px"><h2 style="margin: 0; font: 700 clamp(28px, 3vw, 40px) 'Noto Sans KR', sans-serif; letter-spacing: -.035em">사계절 프로젝트 — 네 계절, 하나의 이야기</h2></section>
+
+<article class="mcard reveal" style="position: relative; overflow: hidden; background: #E3F0FB; color: #16161A; border-radius: 28px; padding: 14px 14px 22px; display: flex; flex-direction: column" data-d="0">
+<span aria-hidden="true" style="position: absolute; right: -8px; bottom: -18px; font: 800 96px/1 Inter, sans-serif; letter-spacing: -.05em; color: rgba(30,111,184,.10); pointer-events: none">SUMMER</span>
+<div style="overflow: hidden; border-radius: 18px"><img src="assets/yeoreum-gobaek.webp" alt="여름고백 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block" class="cv"></div>
+<div style="position: relative; padding: 20px 10px 0; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<p style="margin: 0; font: 700 13px Inter, sans-serif; color: #1E5F9E">01 · SUMMER · 발라드</p>
+<h3 style="margin: 0; white-space: nowrap"><button class="ttl" style="color: #16161A" type="button" data-i="0" aria-haspopup="dialog" aria-label="여름고백 전체 크레딧 보기">여름고백<span class="ttl-tag" style="color: #1E5F9E; background: rgba(255,255,255,.8)">Credits</span></button></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.7; color: #2E3E52; flex-grow: 1">가장 뜨거웠던 여름, 바다 앞에서 용기 내 건넨 고백.</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #4B5B70">feat. 채온 · 2023.08.17<br>기획 · 작사 · 작곡</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" style="background: rgba(255,255,255,.75); color: #16161A" href="https://open.spotify.com/album/2qRCQJ27TMYQtMJPdcbrlL">Spotify ↗</a><a class="chip" style="background: rgba(255,255,255,.75); color: #16161A" href="https://youtu.be/58H9jQI0JtU">Video ↗</a></div>
+</div>
+</article>
+<article class="mcard reveal" style="position: relative; overflow: hidden; background: #FCE9EF; color: #16161A; border-radius: 28px; padding: 14px 14px 22px; display: flex; flex-direction: column" data-d="1">
+<span aria-hidden="true" style="position: absolute; right: -8px; bottom: -18px; font: 800 96px/1 Inter, sans-serif; letter-spacing: -.05em; color: rgba(176,64,104,.10); pointer-events: none">SPRING</span>
+<div style="overflow: hidden; border-radius: 18px"><img src="assets/eonjena-bom.webp" alt="언제나 봄이 돼줄래 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block" class="cv"></div>
+<div style="position: relative; padding: 20px 10px 0; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<p style="margin: 0; font: 700 13px Inter, sans-serif; color: #9E3A5E">02 · SPRING · 발라드</p>
+<h3 style="margin: 0; white-space: nowrap"><button class="ttl" style="color: #16161A" type="button" data-i="1" aria-haspopup="dialog" aria-label="언제나 봄이 돼줄래 전체 크레딧 보기">언제나 봄이 돼줄래<span class="ttl-tag" style="color: #9E3A5E; background: rgba(255,255,255,.8)">Credits</span></button></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.7; color: #4E2E3A; flex-grow: 1">벚꽃 아래 나눈 약속. “언제나 나의 봄이 돼줄래?”</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #6E4B58">feat. 주대건 · 2024.04.05<br>기획 · 작곡</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" style="background: rgba(255,255,255,.75); color: #16161A" href="https://open.spotify.com/album/5aMIWz6OLYcqbHNkdGX3RD">Spotify ↗</a><a class="chip" style="background: rgba(255,255,255,.75); color: #16161A" href="https://youtu.be/OsRdO_zLKX4">Video ↗</a></div>
+</div>
+</article>
+<article class="mcard reveal" style="position: relative; overflow: hidden; background: #F8ECDD; color: #16161A; border-radius: 28px; padding: 14px 14px 22px; display: flex; flex-direction: column" data-d="2">
+<span aria-hidden="true" style="position: absolute; right: -8px; bottom: -18px; font: 800 96px/1 Inter, sans-serif; letter-spacing: -.05em; color: rgba(150,80,30,.11); pointer-events: none">FALL</span>
+<div style="overflow: hidden; border-radius: 18px"><img src="assets/fall-with-you.webp" alt="Fall with you 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block" class="cv"></div>
+<div style="position: relative; padding: 20px 10px 0; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<p style="margin: 0; font: 700 13px Inter, sans-serif; color: #8A4A1C">03 · FALL · R&amp;B/Soul</p>
+<h3 style="margin: 0; white-space: nowrap"><button class="ttl" style="color: #16161A" type="button" data-i="2" aria-haspopup="dialog" aria-label="Fall with you 전체 크레딧 보기">Fall with you<span class="ttl-tag" style="color: #8A4A1C; background: rgba(255,255,255,.8)">Credits</span></button></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.7; color: #4A3424; flex-grow: 1">변한 것은 우리가 아닌 짙어진 계절뿐. 어색한 침묵 속 연인을 그린 가을 R&amp;B.</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #6B5040">feat. YICHAE, Sihyeon Luliano · 2024.10.23<br>기획 · 작곡</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" style="background: rgba(255,255,255,.75); color: #16161A" href="https://open.spotify.com/album/29kzRBwB4Rug9rSo9ASuxJ">Spotify ↗</a><a class="chip" style="background: rgba(255,255,255,.75); color: #16161A" href="https://youtu.be/shSRy2bFdyU">Video ↗</a></div>
+</div>
+</article>
+<article class="mcard reveal" style="position: relative; overflow: hidden; background: #1F2A44; color: #FFFFFF; border-radius: 28px; padding: 14px 14px 22px; display: flex; flex-direction: column" data-d="3">
+<span aria-hidden="true" style="position: absolute; right: -8px; bottom: -18px; font: 800 96px/1 Inter, sans-serif; letter-spacing: -.05em; color: rgba(255,255,255,.07); pointer-events: none">WINTER</span>
+<div style="overflow: hidden; border-radius: 18px"><img src="assets/acedia.webp" alt="Acedia 커버" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block" class="cv"></div>
+<div style="position: relative; padding: 20px 10px 0; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<p style="margin: 0; font: 700 13px Inter, sans-serif; color: #A9C2EE">04 · WINTER · 록/메탈</p>
+<h3 style="margin: 0; white-space: nowrap"><button class="ttl" style="color: #FFFFFF" type="button" data-i="3" aria-haspopup="dialog" aria-label="Acedia 전체 크레딧 보기">Acedia<span class="ttl-tag" style="color: #FFFFFF; background: rgba(255,255,255,.14)">Credits</span></button></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.7; color: #DCE4F3; flex-grow: 1">권태 끝에 찾아온 이별. 사계절 이야기의 마지막 장을 록 사운드로 담았습니다.</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #B8C4DA">feat. 김경준 of 브로큰 발렌타인 · 2025.12.21<br>기획 · 작곡</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><a class="chip" style="background: rgba(255,255,255,.14); color: #FFFFFF" href="https://open.spotify.com/track/1LWVxPQJl6nOfGyBV8KSQe">Spotify ↗</a><a class="chip" style="background: rgba(255,255,255,.14); color: #FFFFFF" href="https://youtu.be/Y_4rUQZKUjM">Video ↗</a></div>
+</div>
+</article>
+
+
+<section class="reveal" style="grid-column: 1 / -1; padding: 56px 4px 8px"><h2 style="margin: 0; font: 700 clamp(28px, 3vw, 40px) 'Noto Sans KR', sans-serif; letter-spacing: -.035em">Tools</h2></section>
+
+<section class="reveal" id="tools" style="grid-column: 1 / -1; background: #FFFFFF; border-radius: 28px; padding: 28px; display: flex; flex-wrap: wrap; gap: 28px 40px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0; padding: 4px">
+<p style="margin: 0 0 16px; font: 600 13px Inter, sans-serif; color: #5A5A66">AI &amp; SOFTWARE</p>
+<div style="display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px 16px; align-items: center; font-size: 14px">
+<span style="color: #5A5A66; font-size: 13px">Sequencer</span><div style="display: flex; flex-wrap: wrap; gap: 6px"><span class="chip">Cubase</span><span class="chip">Pro Tools</span><span class="chip">Logic</span></div>
+<span style="color: #5A5A66; font-size: 13px">Program</span><div style="display: flex; flex-wrap: wrap; gap: 6px"><span class="chip">Melodyne</span><span class="chip">Splice</span><span class="chip">Finale</span></div>
+<span style="color: #5A5A66; font-size: 13px">Music AI</span><div style="display: flex; flex-wrap: wrap; gap: 6px"><span class="chip">Synthesizer V</span><span class="chip">Suno AI</span></div>
+<span style="color: #5A5A66; font-size: 13px">Gen AI · Design</span><div style="display: flex; flex-wrap: wrap; gap: 6px"><span class="chip">ChatGPT</span><span class="chip">Miricanvas</span></div>
+</div>
+</div>
+<img src="assets/piano.webp" alt="피아노를 연주하는 김우정" style="flex: 1 1 360px; min-width: 0; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 60%; border-radius: 20px; display: block">
+</section>
+
+
+</div>
+<p style="margin: 32px 4px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #5A5A66"><span>© Kim WooJeong</span><span>Seoul, Korea</span></p>
+</div>
+</div>
+<div class="modal" id="credits" role="dialog" aria-modal="true" aria-label="전체 크레딧" hidden>
+<div class="mback" data-close></div>
+<div class="mbox">
+<div class="mhead"><p class="mlabel">FULL CREDITS</p><button type="button" class="mclose" data-close aria-label="닫기"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#16161A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
+<div class="mpanel" data-i="0" hidden><h3 class="mtitle">여름고백</h3><div class="cgrid"><div class="crow"><span>기획</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>김우정, 라포</span></div><div class="crow"><span>Lyrics</span><span>김우정, 제이나</span></div><div class="crow"><span>Arranged</span><span>라포</span></div><div class="crow"><span>Vocal</span><span>채온 (CHAION)</span></div><div class="crow"><span>Guitar</span><span>장재원</span></div><div class="crow"><span>Bass</span><span>김동철</span></div><div class="crow"><span>Drums · Keys · Synth</span><span>라포</span></div><div class="crow"><span>Vocal Director</span><span>제이나</span></div><div class="crow"><span>Music Producer</span><span>라포</span></div><div class="crow"><span>Mixed</span><span>김태용 @AMPIA Studio</span></div><div class="crow"><span>Mastered</span><span>HBMS @Joseph J Park</span></div><div class="crow"><span>Artwork &amp; Design</span><span>삼장</span></div></div><p class="cnote">라포뮤직 · (주)디지탈레코드 · 2023.08.17</p></div><div class="mpanel" data-i="1" hidden><h3 class="mtitle">언제나 봄이 돼줄래</h3><div class="cgrid"><div class="crow"><span>Album Planning</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>김우정, 라포</span></div><div class="crow"><span>Lyrics</span><span>제이나</span></div><div class="crow"><span>Arranged</span><span>라포</span></div><div class="crow"><span>Vocal</span><span>주대건</span></div><div class="crow"><span>Guitar</span><span>임선호</span></div><div class="crow"><span>String</span><span>강민훈 @AimStrings</span></div><div class="crow"><span>Bass</span><span>김동철</span></div><div class="crow"><span>Guide Vocal</span><span>남교위</span></div><div class="crow"><span>Music Producer</span><span>라포</span></div><div class="crow"><span>Mixed</span><span>김태용 @AMPIA Studio</span></div><div class="crow"><span>Mastered</span><span>권남우 @82_1Sound</span></div><div class="crow"><span>Artwork</span><span>Goedart</span></div></div><p class="cnote">라포뮤직 · 오감엔터테인먼트 · 2024.04.05</p></div><div class="mpanel" data-i="2" hidden><h3 class="mtitle">Fall with you</h3><div class="cgrid"><div class="crow"><span>Album Planning</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>라포, 김우정</span></div><div class="crow"><span>Lyrics</span><span>제이나, Sihyeon Luliano</span></div><div class="crow"><span>Arranged</span><span>라포</span></div><div class="crow"><span>Vocal</span><span>YICHAE</span></div><div class="crow"><span>Rap</span><span>Sihyeon Luliano</span></div><div class="crow"><span>Guitar</span><span>장재원</span></div><div class="crow"><span>Programming</span><span>라포</span></div><div class="crow"><span>Vocal Director</span><span>제이나</span></div><div class="crow"><span>Music Producer</span><span>라포</span></div><div class="crow"><span>Mixed</span><span>김태용 @AMPIA Studio</span></div><div class="crow"><span>Mastered</span><span>Joseph J Park @HBMS</span></div></div><p class="cnote">라포뮤직 · 오감엔터테인먼트 · 2024.10.23</p></div><div class="mpanel" data-i="3" hidden><h3 class="mtitle">Acedia</h3><div class="cgrid"><div class="crow"><span>Album Planning</span><span>김우정</span></div><div class="crow"><span>Composed</span><span>라포, 김우정</span></div><div class="crow"><span>Lyrics</span><span>제이나</span></div><div class="crow"><span>Arranged</span><span>라포</span></div><div class="crow"><span>Vocal</span><span>김경준 (브로큰 발렌타인)</span></div><div class="crow"><span>Guitar</span><span>임선호</span></div><div class="crow"><span>Bass</span><span>김동철</span></div><div class="crow"><span>Drums · Keys · MIDI</span><span>라포</span></div><div class="crow"><span>Music Producer</span><span>라포</span></div><div class="crow"><span>Artwork</span><span>김우정</span></div><div class="crow"><span>A&amp;R</span><span>문화리아츠도로시</span></div><div class="crow"><span>Recorded</span><span>김태용 @AMPIA Studio, 라포 @라포뮤직</span></div><div class="crow"><span>Mix &amp; Mastered</span><span>라포 @라포뮤직</span></div></div><p class="cnote">라포뮤직 · 지니뮤직, Stone Music Entertainment · 2025.12.21</p></div>
+</div>
+</div>
+<script>
+(function(){var m=document.getElementById('credits'),last=null;
+function open(i){m.querySelectorAll('.mpanel').forEach(function(p){p.hidden=p.dataset.i!==i});m.hidden=false;document.body.style.overflow='hidden';m.querySelector('.mclose').focus();}
+function close(){m.hidden=true;document.body.style.overflow='';if(last)last.focus();}
+document.querySelectorAll('.ttl').forEach(function(b){b.addEventListener('click',function(){last=b;open(b.dataset.i)})});
+m.querySelectorAll('[data-close]').forEach(function(x){x.addEventListener('click',close)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)close()});})();
+</script>
+<script>
+(function(){var els=document.querySelectorAll('.reveal');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(ents){ents.forEach(function(en){if(en.isIntersecting){var e=en.target;e.style.animationDelay=(0.05+0.13*(+e.dataset.d||0))+'s';e.classList.add('in');io.unobserve(e);}})},{threshold:.15});
+els.forEach(function(e){io.observe(e)});})();
+</script>
+
+<div class="pv-badge">효과 미리보기 · 실제 사이트에는 아직 적용 전</div>
+<script>
+(function(){
+var bar=document.getElementById('topbar');
+function onS(){bar.classList.toggle('stuck',window.scrollY>40)}window.addEventListener('scroll',onS,{passive:true});onS();
+var kinds=['summer','spring','fall','winter'];
+document.querySelectorAll('.mcard').forEach(function(c,ci){
+  var fx=document.createElement('div');fx.className='fx '+kinds[ci%4];
+  for(var k=0;k<22;k++){var i=document.createElement('i');i.style.left=(Math.random()*96)+'%';
+    i.style.animationDuration=(kinds[ci%4]==='summer'?2.2:3.2+Math.random()*2.4)+'s';
+    i.style.animationDelay=(-Math.random()*4)+'s';var sc=.6+Math.random()*.8;i.style.scale=sc;fx.appendChild(i);}
+  c.appendChild(fx);
+  if(!window.matchMedia('(hover:hover)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){fx.classList.add('play');setTimeout(function(){fx.classList.remove('play')},4200);io.disconnect();}})},{threshold:.5});io.observe(c);}
+});
+if(window.matchMedia('(hover:hover)').matches&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.querySelectorAll('.tiltcard, .mcard').forEach(function(c){
+    var t=c.classList.contains('mcard')?c.querySelector('.cv').parentElement:c;
+    if(t!==c){t.style.transition='transform .25s ease';}
+    c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      t.style.transform='perspective(800px) rotateY('+(x*8)+'deg) rotateX('+(-y*8)+'deg)'+(t===c?' translateY(-6px)':'');});
+    c.addEventListener('mouseleave',function(){t.style.transform='';});
+  });}
+})();
+</script>
+</body>
+</html>
