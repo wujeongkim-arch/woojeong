@@ -65,8 +65,8 @@ body{word-break:keep-all;overflow-wrap:break-word}
 @keyframes lineUp{from{transform:translateY(105%);opacity:0}to{transform:none;opacity:1}}
 .fadein{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) both}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-#topbar{position:sticky;top:0;z-index:40;margin:0 -16px;padding-left:20px !important;padding-right:20px !important;transition:background .3s,box-shadow .3s,backdrop-filter .3s;border-radius:0 0 22px 22px}
-#topbar.stuck{background:rgba(242,242,244,.72);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 6px 24px rgba(22,22,26,.08);padding-bottom:16px !important;padding-top:16px !important}
+#topbar{position:sticky;top:0;z-index:40;margin:0 -16px;padding-left:20px !important;padding-right:20px !important;transition:background .3s,box-shadow .3s;border-radius:0 0 22px 22px}
+#topbar.stuck{background:rgba(242,242,244,.96);box-shadow:0 6px 24px rgba(22,22,26,.08);padding-bottom:16px !important;padding-top:16px !important}
 .tiltcard{transition:transform .25s ease,box-shadow .35s ease;transform-style:preserve-3d;will-change:transform}
 .tiltcard:hover{box-shadow:0 24px 48px rgba(22,22,26,.18)}
 .modal:not([hidden]) .mback{animation:fadeIn .25s ease both}
@@ -137,7 +137,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
 <img src="assets/exhibition-ghetto.webp" alt="전시 〈마지막 이야기, 겨울〉 현장 — 사계절 싱글 커버 액자와 감상용 태블릿" style="flex: 1 1 440px; min-width: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 50%; border-radius: 20px; display: block">
 <div style="flex: 1 1 360px; min-width: 0; padding: 8px 12px 8px 0">
 <p style="margin: 0 0 20px; font: 700 19px/1.45 'Noto Sans KR', sans-serif; letter-spacing: -.02em; color: #2A4FD6">2025 지역문화예술육성지원사업 다원분야(전시) 선정</p>
-<h2 style="margin: 0 0 10px; text-indent: -.42em; font: 700 clamp(30px, 3.4vw, 46px)/1.2 'Noto Sans KR', sans-serif; letter-spacing: -.04em">〈마지막 이야기, 겨울〉</h2>
+<h2 style="margin: 0 0 10px; font: 700 clamp(30px, 3.4vw, 46px)/1.2 'Noto Sans KR', sans-serif; letter-spacing: -.04em">마지막 이야기, 겨울</h2>
 <p style="margin: 0 0 28px; font: 500 18px 'Noto Sans KR', sans-serif; color: #2A4FD6">2025.12.20 · 카페 게토 · 주최·주관 김우정</p>
 <p style="margin: 0 0 18px; font-size: 17px; line-height: 1.8; color: #3D3F55">사계절 음반 시리즈의 마지막 장을 전시로 열었습니다. 네 계절의 이야기를 담은 리플렛과 음반, 겨울의 정서를 담은 특별 메뉴로 음악을 듣고, 읽고, 맛보는 공간을 직접 기획·운영했습니다.</p>
 <p style="margin: 0; font-size: 14px; color: #5A5A66">후원 경상남도 · 경남문화예술진흥원</p>
@@ -272,11 +272,11 @@ els.forEach(function(e){io.observe(e)});})();
 <script>
 (function(){
 var bar=document.getElementById('topbar');
-function onS(){bar.classList.toggle('stuck',window.scrollY>40)}window.addEventListener('scroll',onS,{passive:true});onS();
+var tick=0;function onS(){tick=0;bar.classList.toggle('stuck',window.scrollY>40)}window.addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(onS)},{passive:true});onS();
 var kinds=['summer','spring','fall','winter'];
 document.querySelectorAll('.mcard').forEach(function(c,ci){
   var fx=document.createElement('div');fx.className='fx '+kinds[ci%4];
-  for(var k=0;k<22;k++){var i=document.createElement('i');i.style.left=(Math.random()*96)+'%';
+  for(var k=0;k<16;k++){var i=document.createElement('i');i.style.left=(Math.random()*96)+'%';
     i.style.animationDuration=(kinds[ci%4]==='summer'?2.2:3.2+Math.random()*2.4)+'s';
     i.style.animationDelay=(-Math.random()*4)+'s';var sc=.6+Math.random()*.8;i.style.scale=sc;fx.appendChild(i);}
   c.appendChild(fx);
@@ -287,9 +287,11 @@ if(window.matchMedia('(hover:hover)').matches&&!window.matchMedia('(prefers-redu
   document.querySelectorAll('.tiltcard, .mcard').forEach(function(c){
     var t=c.classList.contains('mcard')?c.querySelector('.cv').parentElement:c;
     if(t!==c){t.style.transition='transform .25s ease';}
-    c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-      t.style.transform='perspective(800px) rotateY('+(x*8)+'deg) rotateX('+(-y*8)+'deg)'+(t===c?' translateY(-6px)':'');});
-    c.addEventListener('mouseleave',function(){t.style.transform='';});
+    var r=null,raf=0,px=0,py=0;
+    c.addEventListener('mouseenter',function(){r=c.getBoundingClientRect();});
+    c.addEventListener('mousemove',function(e){px=e.clientX;py=e.clientY;if(raf)return;raf=requestAnimationFrame(function(){raf=0;if(!r)r=c.getBoundingClientRect();var x=(px-r.left)/r.width-.5,y=(py-r.top)/r.height-.5;
+      t.style.transform='perspective(800px) rotateY('+(x*8)+'deg) rotateX('+(-y*8)+'deg)'+(t===c?' translateY(-6px)':'');});},{passive:true});
+    c.addEventListener('mouseleave',function(){r=null;if(raf){cancelAnimationFrame(raf);raf=0;}t.style.transform='';});
   });}
 })();
 </script>
