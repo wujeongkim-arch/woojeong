@@ -97,6 +97,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
 .pphoto{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s ease}
 .pphoto:hover{transform:scale(1.03);box-shadow:0 20px 40px rgba(0,0,0,.25)}
 @media (prefers-reduced-motion: reduce){.lift,.lift img,.chip,header a,.pphoto{transition:none}.lift:hover,.lift:hover img,.chip:hover,header a:hover,.pphoto:hover{transform:none}}
+@media (max-width:700px){.hero-prof [style*="grid-template-columns: 56px"]{grid-template-columns:40px minmax(0,1fr) !important;gap:12px 12px !important;font-size:15px !important}}
 </style>
 </head>
 <body>
@@ -124,9 +125,9 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </div>
 <div class="hero-prof fadein" style="animation-delay:.35s; flex: 0 1 400px; min-width: 0">
 <img src="assets/profile.webp" alt="김우정 프로필 사진" class="pphoto" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 24px; object-fit: cover; object-position: 50% 15%; display: block; margin-bottom: 24px">
-<div style="display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 12px 16px; font-size: 15px; line-height: 1.6">
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 14px 18px; font-size: 17px; line-height: 1.6">
 <span style="color: #B9C6FF">이름</span><span style="font-weight: 700">김우정 KIM WooJeong</span>
-<span style="color: #B9C6FF">학력</span><span>부산예술대학교 뮤직크리에이터과 졸업<br>명지대학교 미디어앤아트테크놀로지학과 졸업</span>
+<span style="color: #B9C6FF">학력</span><span>부산예술대학교 뮤직크리에이터과&nbsp;졸업<br>명지대학교 미디어앤아트테크놀로지학과&nbsp;졸업</span>
 <span style="color: #B9C6FF">연락</span><span><a href="mailto:wujeong.kim@gmail.com" style="color: #FFFFFF">wujeong.kim@gmail.com</a><br><a href="https://www.instagram.com/frienndshhip/" style="color: #FFFFFF">@frienndshhip</a></span>
 </div>
 </div>
