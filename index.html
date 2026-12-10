@@ -21,7 +21,7 @@ a{color:#2A4FD6}a:hover{color:#16161A}
 .crow span:first-child{color:#5A5A66}.crow span:last-child{text-align:right}
 .cnote{margin:16px 0 0;font-size:13px;color:#5A5A66}
 html{scroll-behavior:smooth}
-@media (max-width:700px){[style*="grid-column: span 2"]{grid-column:1 / -1 !important}section[style*="padding: 64px 56px"],section[style*="padding: 72px 56px"]{padding:40px 28px !important}}
+@media (max-width:700px){[style*="grid-column: span 2"]{grid-column:1 / -1 !important}section[style*="padding: 56px; display"],section[style*="padding: 72px 56px"]{padding:40px 28px !important}}
 .ttl{all:unset;cursor:pointer;display:inline;font:700 20px/1.35 'Noto Sans KR',sans-serif;letter-spacing:-.03em;color:#16161A}
 .ttl:hover{opacity:.75}.ttl:focus-visible{outline:2px solid #2A4FD6;outline-offset:4px;border-radius:6px}
 .ttl-tag{display:inline-block;margin-left:6px;vertical-align:3px;white-space:nowrap;font:600 11px/1 Inter,sans-serif;color:#2A4FD6;padding:4px 8px;border-radius:999px;background:#EEF1FF}
@@ -63,30 +63,30 @@ body{word-break:keep-all;overflow-wrap:break-word}
 
 <div class="main-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
 
-<section style="grid-column: 1 / -1; background: #2A4FD6; color: #FFFFFF; border-radius: 28px; padding: 64px 56px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: flex-end">
-<div style="flex: 1 1 560px">
+<section style="grid-column: 1 / -1; background: #2A4FD6; color: #FFFFFF; border-radius: 28px; padding: 56px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0">
 <p style="margin: 0 0 28px; font: 500 14px Inter, sans-serif; color: #D6DEFF">A&amp;R · New Artist Development</p>
-<h1 style="margin: 0; font: 700 clamp(44px, 5.6vw, 80px)/1.08 'Noto Sans KR', sans-serif; letter-spacing: -.045em">곡을 써 본 A&amp;R,<br>본인을 먼저 <br>브랜딩해 본 기획자.</h1>
+<h1 style="margin: 0 0 28px; font: 700 clamp(44px, 5.6vw, 80px)/1.08 'Noto Sans KR', sans-serif; letter-spacing: -.045em">곡을 써 본 A&amp;R,<br>본인을 먼저 <br>브랜딩해 본 기획자.</h1>
+<p style="max-width: 520px; margin: 0; font-size: 16px; line-height: 1.8; color: #E8ECFF">‘사계절 프로젝트’로 아티스트 김우정을 직접 기획하고 브랜딩했습니다. 콘셉트를 세우고, 곡을 쓰고, 사람을 모아 네 장의 싱글을 발매하기까지. 그 과정을 이제 다른 아티스트의 기획에서 이끕니다.</p>
 </div>
-<p style="flex: 0 1 380px; margin: 0; font-size: 16px; line-height: 1.8; color: #E8ECFF">‘사계절 프로젝트’로 아티스트 김우정을 직접 기획하고 브랜딩했습니다. 콘셉트를 세우고, 곡을 쓰고, 사람을 모아 네 장의 싱글을 발매하기까지. 그 과정을 이제 다른 아티스트의 기획에서 이끕니다.</p>
-</section>
-
-<section style="grid-column: span 2; background: #FFFFFF; border-radius: 28px; padding: 28px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center">
-<img src="assets/profile.webp" alt="김우정 프로필 사진" style="width: 168px; height: 168px; border-radius: 22px; object-fit: cover; object-position: 50% 20%; display: block">
-<div style="flex: 1 1 260px; min-width: 0">
-<p style="margin: 0 0 24px; font: 600 13px Inter, sans-serif; color: #2A4FD6">PROFILE</p>
-<div style="display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px 20px; font-size: 15px; line-height: 1.6">
+<div style="flex: 0 1 340px; min-width: 0; background: #FFFFFF; color: #16161A; border-radius: 24px; padding: 24px">
+<img src="assets/profile.webp" alt="김우정 프로필 사진" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 16px; object-fit: cover; object-position: 50% 20%; display: block; margin-bottom: 20px">
+<p style="margin: 0 0 14px; font: 600 13px Inter, sans-serif; color: #2A4FD6">PROFILE</p>
+<div style="display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 10px 14px; font-size: 14px; line-height: 1.6">
 <span style="color: #5A5A66">이름</span><span style="font-weight: 700">김우정 KIM WooJeong</span>
 <span style="color: #5A5A66">학력</span><span>명지대학교 미디어앤아트테크놀로지학과 졸업</span>
 <span style="color: #5A5A66">연락</span><span><a href="mailto:wujeong.kim@gmail.com">wujeong.kim@gmail.com</a><br><a href="https://www.instagram.com/frienndshhip/">@frienndshhip</a></span>
 </div>
 </div>
 </section>
-<section style="grid-column: span 2; background: #E9EDFF; border-radius: 28px; padding: 36px 40px; display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
-<p style="margin: 0; font: 600 13px Inter, sans-serif; color: #2A4FD6">EXHIBITION · 2025 지역문화예술육성지원사업 다원분야(전시) 선정</p>
-<div>
+
+<section style="grid-column: 1 / -1; background: #E9EDFF; border-radius: 28px; padding: 36px 40px; display: flex; flex-wrap: wrap; gap: 20px 48px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 360px; min-width: 0">
+<p style="margin: 0 0 20px; font: 600 13px Inter, sans-serif; color: #2A4FD6">EXHIBITION · 2025 지역문화예술육성지원사업 다원분야(전시) 선정</p>
 <h2 style="margin: 0 0 6px; font: 700 clamp(26px, 2.6vw, 34px)/1.25 'Noto Sans KR', sans-serif; letter-spacing: -.035em">전시 〈마지막 이야기, 겨울〉</h2>
-<p style="margin: 0 0 16px; font: 500 15px 'Noto Sans KR', sans-serif; color: #2A4FD6">2025.12.20 · 카페 게토 · 주최·주관 김우정</p>
+<p style="margin: 0; font: 500 15px 'Noto Sans KR', sans-serif; color: #2A4FD6">2025.12.20 · 카페 게토 · 주최·주관 김우정</p>
+</div>
+<div style="flex: 1 1 420px; min-width: 0">
 <p style="margin: 0 0 14px; font-size: 15px; line-height: 1.75; color: #3D3F55">사계절 음반 시리즈의 마지막 장을 전시로 열었습니다. 네 계절의 이야기를 담은 리플렛과 음반, 겨울의 정서를 담은 특별 메뉴로 음악을 듣고, 읽고, 맛보는 공간을 직접 기획·운영했습니다.</p>
 <p style="margin: 0; font-size: 13px; color: #5A5A66">후원 경상남도 · 경남문화예술진흥원</p>
 </div>
