@@ -98,6 +98,14 @@ body{word-break:keep-all;overflow-wrap:break-word}
 .pphoto:hover{transform:scale(1.03);box-shadow:0 20px 40px rgba(0,0,0,.25)}
 @media (prefers-reduced-motion: reduce){.lift,.lift img,.chip,header a,.pphoto{transition:none}.lift:hover,.lift:hover img,.chip:hover,header a:hover,.pphoto:hover{transform:none}}
 @media (max-width:700px){.hero-prof [style*="grid-template-columns: 56px"]{grid-template-columns:40px minmax(0,1fr) !important;gap:12px 12px !important;font-size:15px !important}}
+
+.fx.summer::before{content:"";position:absolute;right:-22%;top:-18%;width:95%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,250,225,1) 0%,rgba(255,214,110,.85) 12%,rgba(255,184,70,.45) 30%,rgba(255,170,60,.12) 50%,rgba(255,170,60,0) 64%);mix-blend-mode:normal;animation:sunPulse 3.2s ease-in-out infinite;animation-play-state:paused}
+.fx.summer::after{content:"";position:absolute;right:-77%;top:-73%;width:205%;aspect-ratio:1;background:repeating-conic-gradient(from 0deg,rgba(255,206,110,.45) 0deg 4deg,rgba(255,206,110,0) 4deg 14deg);-webkit-mask:radial-gradient(circle,#000 0%,rgba(0,0,0,.6) 22%,transparent 52%);mask:radial-gradient(circle,#000 0%,rgba(0,0,0,.7) 24%,transparent 50%);mix-blend-mode:normal;animation:sunRays 22s linear infinite;animation-play-state:paused}
+.mcard:has(.fx.summer):hover .cv{filter:saturate(1.15) brightness(1.06) sepia(.12)}
+.mcard .cv{transition:transform .6s ease,filter .6s ease}
+.mcard:hover .fx.summer::before,.mcard:hover .fx.summer::after,.fx.summer.play::before,.fx.summer.play::after{animation-play-state:running}
+@keyframes sunPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.08);opacity:1}}
+@keyframes sunRays{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
